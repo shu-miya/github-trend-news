@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-05",
+  "captured_at": "2026-12-05T07:45:04+00:00",
+  "timezone": "Asia/Tokyo",
+  "source": "GitHub Trending public HTML (unofficial scraper)",
+  "periods": {
+    "daily": {
+      "source_url": "https://github.com/trending?since=daily",
+      "repositories": [
+        {
+          "rank": 1,
+          "full_name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "intro_ja": "Claude CodeやCodexなどに、仕様作成・テスト駆動開発・調査・レビュー・チケット分割の手順を追加し、実装品質と作業の再現性を高めるスキル集です。",
+          "language": "Shell",
+          "category": "AI・エージェント",
+          "stars_period": 694,
+          "stars_total": 339819,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:07+00:00",
+            "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+            "use_case_ja": "Claude CodeやCodexなどに、仕様作成・テスト駆動開発・調査・レビュー・チケット分割の手順を追加し、実装品質と作業の再現性を高めるスキル集です。",
+            "topics": [],
+            "license": "MIT",
+            "forks": 28767,
+            "stars_total": 339819,
+            "pushed_on": "2026-12-05",
+            "created_on": "2026-02-03",
+            "homepage": "https://aihero.dev/skills",
+            "readme_excerpt": "My agent skills that I use every day to do real engineering - not vibe coding.",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v1.3.2",
+              "date": "2026-10-29",
+              "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2"
+            },
+            "archived": false,
+            "editorial": {
+              "reviewed_on": "2026-11-02",
+              "readme_url": "https://github.com/mattpocock/skills/blob/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/README.md",
+              "use_case_ja": "Claude CodeやCodexなどに、仕様作成・テスト駆動開発・調査・レビュー・チケット分割の手順を追加し、実装品質と作業の再現性を高めるスキル集です。",
+              "verified_features": [
+                "/to-spec、/to-tickets、/implement、/code-reviewなど、仕様から実装・レビューまでの手順を提供する。",
+                "/tddと/diagnosing-bugsは、テストとデバッグのフィードバックループを支援する。",
+                "/grill-with-docsや/research など、要件の明確化・根拠付き調査・ドキュメント整備のためのスキルがある。"
+              ],
+              "requirements": [
+                "Claude Code、Codex、Copilot、Gemini CLIなど、READMEに記載された対応エージェントで導入する。",
+                "初回は /setup-matt-pocock-skills を各リポジトリで実行し、課題管理やドキュメントの保存先を設定する。"
+              ],
+              "cautions": [
+                "プラグイン導入とskills.shによるファイル導入を同じエージェントで併用するとスキルが重複するため、片方を選ぶ。",
+                "skills.shによる導入はファイルのコピーであり、更新は手動。導入するスキルの指示内容とリポジトリへの変更をレビューする。"
+              ],
+              "recommendation_ja": "既存の開発・研究フローに小さく取り込みやすい。まずTDD・調査・レビュー系の個別スキルから試す。",
+              "project_fit": [
+                {
+                  "project": "Agent Relay",
+                  "level": "条件付き",
+                  "reason": "連携仕様の定義・テスト・コードレビューには適するが、エージェント間通信を実装するランタイムではない。"
+                },
+                {
+                  "project": "GitHub自動化",
+                  "level": "高",
+                  "reason": "データ収集処理のTDD、変更差分レビュー、仕様・Issue整理の品質向上に使える。GitHub Actions自体の代替ではない。"
+                },
+                {
+                  "project": "日本株研究",
+                  "level": "条件付き",
+                  "reason": "検証仕様、失敗ケース、バックテストのテスト設計に使える。金融時系列の専用モデルやデータは含まれない。"
+                },
+                {
+                  "project": "AIリサーチ基盤",
+                  "level": "高",
+                  "reason": "/research、/to-spec、/triageなどをResearch OSの研究・実装フローに組み込める可能性がある。"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "C++",
+          "category": "その他",
+          "stars_period": 49,
+          "stars_total": 91123,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:08+00:00",
+            "summary": "Bitcoin Core integration/staging tree",
+            "use_case_ja": null,
+            "topics": [
+              "bitcoin",
+              "c-plus-plus",
+              "cryptocurrency",
+              "cryptography",
+              "p2p"
+            ],
+            "license": "MIT",
+            "forks": 39568,
+            "stars_total": 91123,
+            "pushed_on": "2026-12-04",
+            "created_on": "2010-12-19",
+            "homepage": "https://bitcoincore.org/en/download",
+            "readme_excerpt": "Bitcoin Core integration/staging tree =====================================",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v32.1",
+              "date": "2026-10-28",
+              "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.1"
+            },
+            "archived": false
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 231,
+          "stars_total": 17474,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:08+00:00",
+            "summary": "The Open Standard for Generative UI",
+            "use_case_ja": null,
+            "topics": [
+              "ag-ui",
+              "agent",
+              "agents",
+              "ai",
+              "generative-ui",
+              "javascript"
+            ],
+            "license": "MIT",
+            "forks": 1232,
+            "stars_total": 17474,
+            "pushed_on": "2026-12-05",
+            "created_on": "2024-12-02",
+            "homepage": "https://www.openui.com",
+            "readme_excerpt": "src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\"",
+            "readme_features": [
+              "openui.com for the full docs",
+              "Quickstart to scaffold a working app",
+              "examples/README.md to find a focused reference implementation",
+              "Cookbooks for complete walkthroughs with runnable code"
+            ],
+            "latest_release": {
+              "tag": "@openuidev/devtools@0.3.2",
+              "date": "2026-12-04",
+              "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/devtools%400.3.2"
+            },
+            "archived": false
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": "",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "Python",
+          "category": "その他",
+          "stars_period": 297,
+          "stars_total": 20548
+        },
+        {
+          "rank": 5,
+          "full_name": "Universidade-Livre/ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": null,
+          "category": "その他",
+          "stars_period": 59,
+          "stars_total": 21362
+        },
+        {
+          "rank": 6,
+          "full_name": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "intro_ja": "サービスを動かすサーバーや基盤に関係するプロジェクトです。",
+          "language": "Kotlin",
+          "category": "クラウド・インフラ",
+          "stars_period": 135,
+          "stars_total": 3201
+        },
+        {
+          "rank": 7,
+          "full_name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 28,
+          "stars_total": 7335
+        },
+        {
+          "rank": 8,
+          "full_name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 66,
+          "stars_total": 31510
+        },
+        {
+          "rank": 9,
+          "full_name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "intro_ja": "既存のサービスや開発環境に機能を追加する仕組みです。",
+          "language": "TypeScript",
+          "category": "開発ツール",
+          "stars_period": 279,
+          "stars_total": 21736
+        },
+        {
+          "rank": 10,
+          "full_name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 158,
+          "stars_total": 60710
+        },
+        {
+          "rank": 11,
+          "full_name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description": "TradingAgents: Towards Agentic Finance Research",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 215,
+          "stars_total": 125313
+        }
+      ]
+    },
+    "weekly": {
+      "source_url": "https://github.com/trending?since=weekly",
+      "repositories": [
+        {
+          "rank": 1,
+          "full_name": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "description": "",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "Lean",
+          "category": "その他",
+          "stars_period": 761,
+          "stars_total": 1961,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:09+00:00",
+            "summary": null,
+            "use_case_ja": null,
+            "topics": [],
+            "license": "Apache-2.0",
+            "forks": 254,
+            "stars_total": 1961,
+            "pushed_on": "2026-12-02",
+            "created_on": "2026-08-06",
+            "homepage": null,
+            "readme_excerpt": "Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the Palomar submission template (Challenge.lean / Solution.lean / comparator.json / formaliz",
+            "readme_features": [],
+            "latest_release": null,
+            "archived": false
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 2050,
+          "stars_total": 45566,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:10+00:00",
+            "summary": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+            "use_case_ja": null,
+            "topics": [
+              "abliteration",
+              "anti-censorship",
+              "anticensorship",
+              "censorship",
+              "censorship-resistance",
+              "llm"
+            ],
+            "license": "AGPL-3.0",
+            "forks": 8639,
+            "stars_total": 45566,
+            "pushed_on": "2026-11-28",
+            "created_on": "2025-09-21",
+            "homepage": "https://heretic-project.org",
+            "readme_excerpt": "Remove censorship, suppress slop, reduce sycophancy, and more. All in an afternoon, on your gaming PC.",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v2.1.0",
+              "date": "2026-11-08",
+              "url": "https://github.com/p-e-w/heretic/releases/tag/v2.1.0"
+            },
+            "archived": true
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 9864,
+          "stars_total": 35435,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:10+00:00",
+            "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+            "use_case_ja": null,
+            "topics": [
+              "ai-security",
+              "anthropic",
+              "application-security",
+              "bug-bounty",
+              "bugbounty",
+              "bugcrowd"
+            ],
+            "license": "MIT",
+            "forks": 3503,
+            "stars_total": 35435,
+            "pushed_on": "2026-12-05",
+            "created_on": "2026-05-05",
+            "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+            "readme_excerpt": "claude-bughunter is a drop-in skill bundle for the Claude Code skills system. Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v2.1",
+              "date": "2026-06-05",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1"
+            },
+            "archived": false
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 4676,
+          "stars_total": 22179
+        },
+        {
+          "rank": 5,
+          "full_name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 4550,
+          "stars_total": 80797
+        },
+        {
+          "rank": 6,
+          "full_name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": null,
+          "category": "AI・エージェント",
+          "stars_period": 3289,
+          "stars_total": 133781
+        },
+        {
+          "rank": 7,
+          "full_name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "intro_ja": "画像や図表の作成・処理に関連します。",
+          "language": "HTML",
+          "category": "AI・エージェント",
+          "stars_period": 4880,
+          "stars_total": 79302
+        },
+        {
+          "rank": 8,
+          "full_name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 4236,
+          "stars_total": 71088
+        },
+        {
+          "rank": 9,
+          "full_name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Shell",
+          "category": "AI・エージェント",
+          "stars_period": 6175,
+          "stars_total": 332975
+        },
+        {
+          "rank": 10,
+          "full_name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 2963,
+          "stars_total": 16561
+        },
+        {
+          "rank": 11,
+          "full_name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 14211,
+          "stars_total": 157025
+        },
+        {
+          "rank": 12,
+          "full_name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "TypeScript",
+          "category": "その他",
+          "stars_period": 3257,
+          "stars_total": 82433
+        },
+        {
+          "rank": 13,
+          "full_name": "yc-software/qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 440,
+          "stars_total": 16303
+        },
+        {
+          "rank": 14,
+          "full_name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "intro_ja": "既存のサービスや開発環境に機能を追加する仕組みです。",
+          "language": "TypeScript",
+          "category": "開発ツール",
+          "stars_period": 1667,
+          "stars_total": 21736
+        }
+      ]
+    },
+    "monthly": {
+      "source_url": "https://github.com/trending?since=monthly",
+      "repositories": [
+        {
+          "rank": 1,
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 29974,
+          "stars_total": 35435,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:10+00:00",
+            "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+            "use_case_ja": null,
+            "topics": [
+              "ai-security",
+              "anthropic",
+              "application-security",
+              "bug-bounty",
+              "bugbounty",
+              "bugcrowd"
+            ],
+            "license": "MIT",
+            "forks": 3503,
+            "stars_total": 35435,
+            "pushed_on": "2026-12-05",
+            "created_on": "2026-05-05",
+            "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+            "readme_excerpt": "claude-bughunter is a drop-in skill bundle for the Claude Code skills system. Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v2.1",
+              "date": "2026-06-05",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1"
+            },
+            "archived": false
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "backnotprop/plannotator",
+          "url": "https://github.com/backnotprop/plannotator",
+          "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 6704,
+          "stars_total": 16524,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:11+00:00",
+            "summary": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+            "use_case_ja": null,
+            "topics": [
+              "agents",
+              "claude-code",
+              "code-review",
+              "codex",
+              "obsidian",
+              "opencode"
+            ],
+            "license": "Apache-2.0",
+            "forks": 1396,
+            "stars_total": 16524,
+            "pushed_on": "2026-12-05",
+            "created_on": "2025-12-28",
+            "homepage": "https://plannotator.ai",
+            "readme_excerpt": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agent.",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v0.29.18",
+              "date": "2026-12-04",
+              "url": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.18"
+            },
+            "archived": false
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 7782,
+          "stars_total": 16561,
+          "details": {
+            "source": "GitHub REST API",
+            "checked_at": "2026-12-05T07:45:11+00:00",
+            "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+            "use_case_ja": "AIエージェントにコーディング作業を依頼したり、開発手順を自動化するためのツールです。",
+            "topics": [],
+            "license": "Apache-2.0",
+            "forks": 1908,
+            "stars_total": 16561,
+            "pushed_on": "2026-12-05",
+            "created_on": "2026-01-16",
+            "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+            "readme_excerpt": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.",
+            "readme_features": [],
+            "latest_release": {
+              "tag": "v1.0",
+              "date": "2026-05-18",
+              "url": "https://github.com/google-labs-code/stitch-skills/releases/tag/v1.0"
+            },
+            "archived": false
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "description": "Public repository for Agent Skills",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 17628,
+          "stars_total": 204498
+        },
+        {
+          "rank": 5,
+          "full_name": "milind-soni/OpenMausBot",
+          "url": "https://github.com/milind-soni/OpenMausBot",
+          "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "TypeScript",
+          "category": "その他",
+          "stars_period": 18877,
+          "stars_total": 30691
+        },
+        {
+          "rank": 6,
+          "full_name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 14334,
+          "stars_total": 80798
+        },
+        {
+          "rank": 7,
+          "full_name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 12922,
+          "stars_total": 71088
+        },
+        {
+          "rank": 8,
+          "full_name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "TypeScript",
+          "category": "AI・エージェント",
+          "stars_period": 44283,
+          "stars_total": 89726
+        },
+        {
+          "rank": 9,
+          "full_name": "sherlock-project/sherlock",
+          "url": "https://github.com/sherlock-project/sherlock",
+          "description": "Hunt down social media accounts by username across social networks",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "Python",
+          "category": "その他",
+          "stars_period": 25867,
+          "stars_total": 121150
+        },
+        {
+          "rank": 10,
+          "full_name": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 6402,
+          "stars_total": 45566
+        },
+        {
+          "rank": 11,
+          "full_name": "NVIDIA/auto-ontology",
+          "url": "https://github.com/NVIDIA/auto-ontology",
+          "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 15591,
+          "stars_total": 19230
+        },
+        {
+          "rank": 12,
+          "full_name": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 9734,
+          "stars_total": 14344
+        },
+        {
+          "rank": 13,
+          "full_name": "tradermonty/claude-trading-skills",
+          "url": "https://github.com/tradermonty/claude-trading-skills",
+          "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 6149,
+          "stars_total": 9812
+        },
+        {
+          "rank": 14,
+          "full_name": "vercel-labs/agent-browser",
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "description": "Browser automation CLI for AI agents",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Rust",
+          "category": "AI・エージェント",
+          "stars_period": 10163,
+          "stars_total": 55568
+        },
+        {
+          "rank": 15,
+          "full_name": "google/elephant-goldfish-model",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "description": "Open-source plugin for designing and reviewing software with agents",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 13408,
+          "stars_total": 25081
+        },
+        {
+          "rank": 16,
+          "full_name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
+          "language": "Shell",
+          "category": "AI・エージェント",
+          "stars_period": 24626,
+          "stars_total": 332976
+        },
+        {
+          "rank": 17,
+          "full_name": "ZhuLinsen/daily_stock_analysis",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+          "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+          "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
+          "language": "Python",
+          "category": "AI・エージェント",
+          "stars_period": 8748,
+          "stars_total": 76032
+        },
+        {
+          "rank": 18,
+          "full_name": "LadybirdBrowser/ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird",
+          "description": "Truly independent web browser",
+          "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
+          "language": "Rust",
+          "category": "その他",
+          "stars_period": 3790,
+          "stars_total": 70483
+        }
+      ]
+    }
+  }
+}
