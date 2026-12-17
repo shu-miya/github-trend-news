@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date_jst": "2026-12-16",
-  "captured_at": "2026-12-16T11:44:27+00:00",
+  "date_jst": "2026-12-17",
+  "captured_at": "2026-12-17T05:51:25+00:00",
   "timezone": "Asia/Tokyo",
   "source": "GitHub Trending public HTML (unofficial scraper)",
   "periods": {
@@ -16,17 +16,17 @@
           "intro_ja": "既存のサービスや開発環境に機能を追加する仕組みです。",
           "language": "JavaScript",
           "category": "開発ツール",
-          "stars_period": 621,
-          "stars_total": 9482,
+          "stars_period": 620,
+          "stars_total": 10386,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:32+00:00",
+            "checked_at": "2026-12-17T05:51:28+00:00",
             "summary": "OpenAI Plugins",
             "use_case_ja": null,
             "topics": [],
             "license": null,
-            "forks": 1220,
-            "stars_total": 9482,
+            "forks": 1274,
+            "stars_total": 10386,
             "pushed_on": "2026-12-14",
             "created_on": "2026-03-04",
             "homepage": null,
@@ -44,11 +44,11 @@
           "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
           "language": "Rust",
           "category": "その他",
-          "stars_period": 830,
-          "stars_total": 2227,
+          "stars_period": 825,
+          "stars_total": 2722,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:33+00:00",
+            "checked_at": "2026-12-17T05:51:29+00:00",
             "summary": "A fast, native Microsoft Teams chat client.",
             "use_case_ja": null,
             "topics": [
@@ -58,8 +58,8 @@
               "rust"
             ],
             "license": "MIT",
-            "forks": 260,
-            "stars_total": 2227,
+            "forks": 294,
+            "stars_total": 2722,
             "pushed_on": "2026-12-16",
             "created_on": "2026-10-07",
             "homepage": "https://danieldaeschle.github.io/rusty-teams/",
@@ -86,11 +86,11 @@
           "intro_ja": "動画やアニメーションの作成・処理に関連します。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 2126,
-          "stars_total": 107781,
+          "stars_period": 2118,
+          "stars_total": 108947,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:34+00:00",
+            "checked_at": "2026-12-17T05:51:29+00:00",
             "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
             "use_case_ja": null,
             "topics": [
@@ -102,9 +102,9 @@
               "animation"
             ],
             "license": "Apache-2.0",
-            "forks": 10152,
-            "stars_total": 107781,
-            "pushed_on": "2026-12-16",
+            "forks": 10154,
+            "stars_total": 108947,
+            "pushed_on": "2026-12-17",
             "created_on": "2026-03-10",
             "homepage": "https://hyperframes.studio",
             "readme_excerpt": "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.",
@@ -125,8 +125,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "HTML",
           "category": "AI・エージェント",
-          "stars_period": 160,
-          "stars_total": 70667
+          "stars_period": 753,
+          "stars_total": 71588
         },
         {
           "rank": 5,
@@ -137,7 +137,7 @@
           "language": "Shell",
           "category": "AI・エージェント",
           "stars_period": 1313,
-          "stars_total": 348965
+          "stars_total": 349913
         },
         {
           "rank": 6,
@@ -147,8 +147,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 2615,
-          "stars_total": 17157
+          "stars_period": 2614,
+          "stars_total": 18227
         },
         {
           "rank": 7,
@@ -158,8 +158,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "C#",
           "category": "AI・エージェント",
-          "stars_period": 521,
-          "stars_total": 1659
+          "stars_period": 523,
+          "stars_total": 1961
         },
         {
           "rank": 8,
@@ -170,7 +170,7 @@
           "language": "Rust",
           "category": "ゲーム・エンタメ",
           "stars_period": 1040,
-          "stars_total": 14463
+          "stars_total": 14941
         },
         {
           "rank": 9,
@@ -180,8 +180,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 170,
-          "stars_total": 10684
+          "stars_period": 173,
+          "stars_total": 11018
         },
         {
           "rank": 10,
@@ -192,7 +192,7 @@
           "language": "Python",
           "category": "開発ツール",
           "stars_period": 6,
-          "stars_total": 3291
+          "stars_total": 3409
         },
         {
           "rank": 11,
@@ -203,7 +203,7 @@
           "language": "Go",
           "category": "セキュリティ",
           "stars_period": 48,
-          "stars_total": 40297
+          "stars_total": 40574
         },
         {
           "rank": 12,
@@ -213,8 +213,8 @@
           "intro_ja": "プログラムの作成や開発作業を助けるプロジェクトです。",
           "language": "Go",
           "category": "開発ツール",
-          "stars_period": 27,
-          "stars_total": 40460
+          "stars_period": 33,
+          "stars_total": 40762
         }
       ]
     },
@@ -229,11 +229,11 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "JavaScript",
           "category": "AI・エージェント",
-          "stars_period": 5826,
-          "stars_total": 41558,
+          "stars_period": 6499,
+          "stars_total": 41853,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:35+00:00",
+            "checked_at": "2026-12-17T05:51:30+00:00",
             "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
             "use_case_ja": "AIコーディングで使うコンテキストを整理し、限られた入力領域を効率よく使うための開発支援ツールです。",
             "topics": [
@@ -245,17 +245,17 @@
               "claude-code-skill"
             ],
             "license": null,
-            "forks": 2762,
-            "stars_total": 41558,
-            "pushed_on": "2026-12-16",
+            "forks": 2761,
+            "stars_total": 41853,
+            "pushed_on": "2026-12-17",
             "created_on": "2026-02-23",
             "homepage": "https://contextmode.ai",
             "readme_excerpt": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.",
             "readme_features": [],
             "latest_release": {
-              "tag": "v2.2.20",
-              "date": "2026-12-13",
-              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.20"
+              "tag": "v2.2.21",
+              "date": "2026-12-16",
+              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.21"
             },
             "archived": false
           }
@@ -268,11 +268,11 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 5745,
-          "stars_total": 17157,
+          "stars_period": 7756,
+          "stars_total": 18228,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:36+00:00",
+            "checked_at": "2026-12-17T05:51:31+00:00",
             "summary": "Autonomous Hacking Agent for Red Team",
             "use_case_ja": null,
             "topics": [
@@ -284,9 +284,9 @@
               "generative-ai"
             ],
             "license": "Apache-2.0",
-            "forks": 3043,
-            "stars_total": 17157,
-            "pushed_on": "2026-12-16",
+            "forks": 3132,
+            "stars_total": 18228,
+            "pushed_on": "2026-12-17",
             "created_on": "2025-06-06",
             "homepage": "https://decepticon.red",
             "readme_excerpt": "The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.",
@@ -307,18 +307,18 @@
           "intro_ja": "画像・映像・デザインなどの制作に関係するプロジェクトです。",
           "language": "TypeScript",
           "category": "デザイン・制作",
-          "stars_period": 11968,
-          "stars_total": 18272,
+          "stars_period": 12710,
+          "stars_total": 18759,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:36+00:00",
+            "checked_at": "2026-12-17T05:51:32+00:00",
             "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
             "use_case_ja": "アーティスト、デザイナー、映像制作者の制作作業を支えるエンジン。作品制作向けのワークフローに関係します。",
             "topics": [],
             "license": "AGPL-3.0",
-            "forks": 2148,
-            "stars_total": 18272,
-            "pushed_on": "2026-12-16",
+            "forks": 1916,
+            "stars_total": 18759,
+            "pushed_on": "2026-12-17",
             "created_on": "2026-10-11",
             "homepage": null,
             "readme_excerpt": "HentaiPark 最初只为 Android 手机开发。目前唯一推荐日常使用的是 Android 手机版。 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。",
@@ -339,8 +339,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 5036,
-          "stars_total": 25200
+          "stars_period": 5035,
+          "stars_total": 25381
         },
         {
           "rank": 5,
@@ -350,8 +350,8 @@
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 1218,
-          "stars_total": 3649
+          "stars_period": 1071,
+          "stars_total": 3707
         },
         {
           "rank": 6,
@@ -361,8 +361,8 @@
           "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
           "language": "Rust",
           "category": "その他",
-          "stars_period": 7804,
-          "stars_total": 20865
+          "stars_period": 6972,
+          "stars_total": 21343
         },
         {
           "rank": 7,
@@ -372,8 +372,8 @@
           "intro_ja": "サービスを動かすサーバーや基盤に関係するプロジェクトです。",
           "language": "TypeScript",
           "category": "クラウド・インフラ",
-          "stars_period": 3337,
-          "stars_total": 95127
+          "stars_period": 3507,
+          "stars_total": 95270
         },
         {
           "rank": 8,
@@ -383,8 +383,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 3996,
-          "stars_total": 9514
+          "stars_period": 3813,
+          "stars_total": 9678
         },
         {
           "rank": 9,
@@ -394,8 +394,8 @@
           "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
           "language": "C++",
           "category": "その他",
-          "stars_period": 2937,
-          "stars_total": 7553
+          "stars_period": 2714,
+          "stars_total": 7786
         },
         {
           "rank": 10,
@@ -405,8 +405,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 1038,
-          "stars_total": 23922
+          "stars_period": 1082,
+          "stars_total": 24012
         },
         {
           "rank": 11,
@@ -416,8 +416,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 446,
-          "stars_total": 1694
+          "stars_period": 483,
+          "stars_total": 1730
         },
         {
           "rank": 12,
@@ -427,8 +427,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 3788,
-          "stars_total": 273369
+          "stars_period": 4237,
+          "stars_total": 273635
         },
         {
           "rank": 13,
@@ -438,8 +438,8 @@
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 19879,
-          "stars_total": 187747
+          "stars_period": 19863,
+          "stars_total": 189690
         },
         {
           "rank": 14,
@@ -449,8 +449,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 8856,
-          "stars_total": 73876
+          "stars_period": 7890,
+          "stars_total": 74137
         },
         {
           "rank": 15,
@@ -460,8 +460,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 3050,
-          "stars_total": 12876
+          "stars_period": 2534,
+          "stars_total": 13080
         },
         {
           "rank": 16,
@@ -471,8 +471,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "JavaScript",
           "category": "AI・エージェント",
-          "stars_period": 6805,
-          "stars_total": 214333
+          "stars_period": 7014,
+          "stars_total": 214880
         },
         {
           "rank": 17,
@@ -482,8 +482,8 @@
           "intro_ja": "既存のサービスや開発環境に機能を追加する仕組みです。",
           "language": "JavaScript",
           "category": "開発ツール",
-          "stars_period": 876,
-          "stars_total": 9482
+          "stars_period": 907,
+          "stars_total": 10384
         },
         {
           "rank": 18,
@@ -493,8 +493,8 @@
           "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
           "language": "TypeScript",
           "category": "その他",
-          "stars_period": 923,
-          "stars_total": 4865
+          "stars_period": 906,
+          "stars_total": 4931
         }
       ]
     },
@@ -509,11 +509,11 @@
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "Go",
           "category": "AI・エージェント",
-          "stars_period": 39085,
-          "stars_total": 43456,
+          "stars_period": 39545,
+          "stars_total": 44282,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:37+00:00",
+            "checked_at": "2026-12-17T05:51:33+00:00",
             "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
             "use_case_ja": null,
             "topics": [
@@ -525,9 +525,9 @@
               "docker"
             ],
             "license": "AGPL-3.0",
-            "forks": 15636,
-            "stars_total": 43456,
-            "pushed_on": "2026-12-16",
+            "forks": 15891,
+            "stars_total": 44282,
+            "pushed_on": "2026-12-17",
             "created_on": "2026-10-08",
             "homepage": null,
             "readme_excerpt": "Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it.",
@@ -553,11 +553,11 @@
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 33071,
-          "stars_total": 38845,
+          "stars_period": 32234,
+          "stars_total": 39045,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:38+00:00",
+            "checked_at": "2026-12-17T05:51:34+00:00",
             "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
             "use_case_ja": null,
             "topics": [
@@ -569,9 +569,9 @@
               "bugcrowd"
             ],
             "license": "MIT",
-            "forks": 3622,
-            "stars_total": 38845,
-            "pushed_on": "2026-12-16",
+            "forks": 3621,
+            "stars_total": 39045,
+            "pushed_on": "2026-12-17",
             "created_on": "2026-05-05",
             "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
             "readme_excerpt": "claude-bughunter is a drop-in skill bundle for the Claude Code skills system. Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in",
@@ -592,11 +592,11 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 17325,
-          "stars_total": 84930,
+          "stars_period": 17534,
+          "stars_total": 85164,
           "details": {
             "source": "GitHub REST API",
-            "checked_at": "2026-12-16T11:44:39+00:00",
+            "checked_at": "2026-12-17T05:51:34+00:00",
             "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
             "use_case_ja": null,
             "topics": [
@@ -608,8 +608,8 @@
               "command-line"
             ],
             "license": "MIT",
-            "forks": 7706,
-            "stars_total": 84930,
+            "forks": 7702,
+            "stars_total": 85164,
             "pushed_on": "2026-12-16",
             "created_on": "2026-01-23",
             "homepage": null,
@@ -631,8 +631,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 9279,
-          "stars_total": 18241
+          "stars_period": 8828,
+          "stars_total": 18290
         },
         {
           "rank": 5,
@@ -642,8 +642,8 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 15288,
-          "stars_total": 74036
+          "stars_period": 15566,
+          "stars_total": 74211
         },
         {
           "rank": 6,
@@ -653,8 +653,8 @@
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 6804,
-          "stars_total": 47346
+          "stars_period": 6845,
+          "stars_total": 47436
         },
         {
           "rank": 7,
@@ -664,8 +664,8 @@
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 41116,
-          "stars_total": 102381
+          "stars_period": 41063,
+          "stars_total": 103164
         },
         {
           "rank": 8,
@@ -675,8 +675,8 @@
           "intro_ja": "既存のサービスや開発環境に機能を追加する仕組みです。",
           "language": "TypeScript",
           "category": "開発ツール",
-          "stars_period": 8931,
-          "stars_total": 25491
+          "stars_period": 9125,
+          "stars_total": 25739
         },
         {
           "rank": 9,
@@ -686,107 +686,96 @@
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Go",
           "category": "AI・エージェント",
-          "stars_period": 6191,
-          "stars_total": 6727
+          "stars_period": 5349,
+          "stars_total": 6803
         },
         {
           "rank": 10,
-          "full_name": "EL4CTEO/blender-skills",
-          "url": "https://github.com/EL4CTEO/blender-skills",
-          "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-          "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
-          "language": "Python",
-          "category": "AI・エージェント",
-          "stars_period": 5051,
-          "stars_total": 6459
-        },
-        {
-          "rank": 11,
           "full_name": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "TypeScript",
           "category": "AI・エージェント",
-          "stars_period": 60391,
-          "stars_total": 187747
+          "stars_period": 62548,
+          "stars_total": 189690
         },
         {
-          "rank": 12,
+          "rank": 11,
           "full_name": "jingyaogong/minimind",
           "url": "https://github.com/jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "intro_ja": "AIの活用や自動化に関係するプロジェクトです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 12099,
-          "stars_total": 77171
+          "stars_period": 12011,
+          "stars_total": 77250
         },
         {
-          "rank": 13,
+          "rank": 12,
           "full_name": "anthropics/skills",
           "url": "https://github.com/anthropics/skills",
           "description": "Public repository for Agent Skills",
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 13920,
-          "stars_total": 208582
+          "stars_period": 13539,
+          "stars_total": 208816
         },
         {
-          "rank": 14,
+          "rank": 13,
           "full_name": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Shell",
           "category": "AI・エージェント",
-          "stars_period": 24466,
-          "stars_total": 338927
+          "stars_period": 24808,
+          "stars_total": 339301
         },
         {
-          "rank": 15,
+          "rank": 14,
           "full_name": "kajisho5/ffmpeg-skill",
           "url": "https://github.com/kajisho5/ffmpeg-skill",
           "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "Python",
           "category": "AI・エージェント",
-          "stars_period": 11193,
-          "stars_total": 17114
+          "stars_period": 11066,
+          "stars_total": 17302
         },
         {
-          "rank": 16,
+          "rank": 15,
           "full_name": "LadybirdBrowser/ladybird",
           "url": "https://github.com/LadybirdBrowser/ladybird",
           "description": "Truly independent web browser",
           "intro_ja": "公開されているソフトウェア開発プロジェクトです。",
           "language": "Rust",
           "category": "その他",
-          "stars_period": 4997,
-          "stars_total": 71939
+          "stars_period": 5135,
+          "stars_total": 72007
         },
         {
-          "rank": 17,
+          "rank": 16,
           "full_name": "VoltAgent/awesome-design-md",
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": null,
           "category": "AI・エージェント",
-          "stars_period": 13667,
-          "stars_total": 141249
+          "stars_period": 14076,
+          "stars_total": 141654
         },
         {
-          "rank": 18,
+          "rank": 17,
           "full_name": "MengTo/Skills",
           "url": "https://github.com/MengTo/Skills",
           "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
           "intro_ja": "AIに作業を任せる「エージェント」に関係するツールです。",
           "language": "HTML",
           "category": "AI・エージェント",
-          "stars_period": 2974,
-          "stars_total": 10541
+          "stars_period": 2955,
+          "stars_total": 10711
         }
       ]
     }
